@@ -1,0 +1,21 @@
+### English (Default)
+- [Home](Home)
+- [Recipes & Outputs](Recipes-and-Outputs)
+- [Item Builders](Item-Builders)
+- [Classic Events](Classic-Events)
+- [Create 6.0 Extensions](Create-6-Extensions)
+- [Logistics, Railways & Machines](Logistics-Railways-and-Machines)
+- [Client Tooltips & Goggles](Client-Tooltips-and-Goggles)
+- [Reference & FAQ](Reference-and-FAQ)
+
+---
+
+### 简体中文 (Chinese)
+- [首页](Home-zh)
+- [配方与概率输出](Recipes-and-Outputs-zh)
+- [自定义物品构建器](Item-Builders-zh)
+- [原版兼容启动期事件](Classic-Events-zh)
+- [Create 6.0 官方扩展点](Create-6-Extensions-zh)
+- [物流、列车与机器离散事件](Logistics-Railways-and-Machines-zh)
+- [客户端 Tooltip、护目镜与 ProbeJS](Client-Tooltips-and-Goggles-zh)
+- [事件总表与常见问题](Reference-and-FAQ-zh)
